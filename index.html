@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#25483c">
+  <meta name="description" content="自分の牧場で愛馬と歩む競走生活。実在のレースから目標を選び、2歳のデビューから引退まで育てるゲームです。">
+  <title>ひづめ日和 | 競走馬育成ゲーム</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css?v=20261120-22a">
+  <script defer src="./sprites.js?v=20261120-22a"></script>
+  <script defer src="./calendar.js?v=20261120-22a"></script>
+  <script defer src="./races-2025.js?v=20261120-22a"></script>
+  <script defer src="./program.js?v=20261120-22a"></script>
+  <script defer src="./history-data.js?v=20261120-22a"></script>
+  <script defer src="./legacy-data.js?v=20261120-22a"></script>
+  <script defer src="./archive-manifest.js?v=20261120-22a"></script>
+  <script defer src="./memorial-data.js?v=20261120-22a"></script>
+  <script defer src="./supplemental-data.js?v=20261120-22a"></script>
+  <script defer src="./history.js?v=20261120-22a"></script>
+  <script defer src="./archive-loader.js?v=20261120-22a"></script>
+  <script defer src="./archive-screen.js?v=20261120-22a"></script>
+  <script defer src="./horses.js?v=20261120-22a"></script>
+  <script defer src="./traits.js?v=20261120-22a"></script>
+  <script defer src="./scouting.js?v=20261120-22a"></script>
+  <script defer src="./surface-observations.js?v=20261120-22a"></script>
+  <script defer src="./lessons.js?v=20261120-22a"></script>
+  <script defer src="./conditions.js?v=20261120-22a"></script>
+  <script defer src="./course-view.js?v=20261120-22a"></script>
+  <script defer src="./race-engine.js?v=20261120-22a"></script>
+  <script defer src="./career-clock.js?v=20261120-22a"></script>
+  <script defer src="./development.js?v=20261120-22a"></script>
+  <script defer src="./observations.js?v=20261120-22a"></script>
+  <script defer src="./prize-data.js?v=20261120-22a"></script>
+  <script defer src="./prizes.js?v=20261120-22a"></script>
+  <script defer src="./model.js?v=20261120-22a"></script>
+  <script defer src="./fanmail.js?v=20261120-22a"></script>
+  <script defer src="./odds.js?v=20261120-22a"></script>
+  <script defer src="./racebook.js?v=20261120-22a"></script>
+  <script defer src="./photos.js?v=20261120-22a"></script>
+  <script defer src="./aptitudes.js?v=20261120-22a"></script>
+  <script defer src="./game.js?v=20261120-22a"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="head-inner">
+      <a href="#farm" class="brand" aria-label="ひづめ日和 牧場ホーム"><canvas data-pixel="shoe" class="brand-icon" aria-hidden="true"></canvas><span><strong>ひづめ日和</strong><small>HOOF &amp; MEADOW</small></span></a>
+      <nav aria-label="メインメニュー">
+        <a href="#farm" data-tab="farm"><canvas data-pixel="barn" aria-hidden="true"></canvas>牧場ホーム</a>
+        <a href="#races" data-tab="races"><canvas data-pixel="flag" aria-hidden="true"></canvas>レース</a>
+        <a href="#career" data-tab="career"><canvas data-pixel="trophy" aria-hidden="true"></canvas>愛馬の歩み</a>
+        <a href="#journal" data-tab="journal"><canvas data-pixel="book" aria-hidden="true"></canvas>育成日誌</a>
+      </nav>
+      <div class="tools">
+        <button id="sound" class="tool-button" aria-label="効果音をオンにする" title="効果音をオンにする"><canvas data-pixel="mute" aria-hidden="true"></canvas></button>
+        <button class="tool-button" data-do="help" aria-label="遊び方" title="遊び方"><span aria-hidden="true">?</span></button>
+      </div>
+    </div>
+  </header>
+  <main id="main"><section class="panel list-panel loading-program" role="status"><h1>牧場を開いています</h1><p>愛馬の記録と世代の番組を準備しています。</p></section></main>
+  <footer class="page-footer"><span><i class="tiny-shoe">∪</i> ひづめ日和</span><span id="save-state"></span></footer>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+  <div id="notice" role="status" aria-live="polite"></div>
+  <noscript>遊ぶにはブラウザの JavaScript を有効にしてください。</noscript>
+</body>
+</html>
